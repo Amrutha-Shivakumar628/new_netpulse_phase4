@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: netpulse-backend
+Version: 1.0.0
+Summary: FastAPI backend for the NetPulse full-stack starter
+Requires-Python: >=3.10
+Requires-Dist: fastapi<1.0,>=0.115
+Requires-Dist: uvicorn[standard]<1.0,>=0.30
